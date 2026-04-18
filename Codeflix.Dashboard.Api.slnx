@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Codeflix.Dashboard.Api.Domain/Codeflix.Dashboard.Api.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Codeflix.Dashboard.Api.UniTests/Codeflix.Dashboard.Api.UniTests.csproj" />
+  </Folder>
+</Solution>
